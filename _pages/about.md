@@ -50,7 +50,7 @@ Shilin Shan\*, **Yuxuan Hu\***, Chuhao Zhou\*, Yimeng Dong, Bohan Hou, Jiaqi Bai
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/freespeed.png' alt="FreeSpeed overview" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/freespeed.png' alt="FreeSpeed overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 [FreeSpeed: Training-Free Speed Control for Generative Robot Policies](https://arxiv.org/abs/2610.05734)
