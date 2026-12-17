@@ -57,7 +57,7 @@ Shilin Shan\*, **Yuxuan Hu\***, Chuhao Zhou\*, Yimeng Dong, Bohan Hou, Jiaqi Bai
 
 **Yuxuan Hu\***, Shilin Shan\*, Qiheng Wang, Jinghan Yang, Junqiao Fan, Hao Wan, Jianfei Yang
 
-*Under review, 2026 · \* Equal contribution*
+*ICLR, 2027 · \* Equal contribution*
 
 [Project](https://yuxuanhu9.github.io/FreeSpeed/)
 
