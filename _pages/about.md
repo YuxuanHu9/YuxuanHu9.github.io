@@ -24,6 +24,7 @@ My current research interests focus on **agentic robots with force and tactile s
 I welcome opportunities to exchange research ideas, learn from others, and explore collaborations. Feel free to reach out via [email](mailto:huyx23@m.fudan.edu.cn)!
 
 # 🔥 News
+- *2026.12:* 🎉 Excited to share that **FreeSpeed** has been accepted to ICLR 2027! See you in San Francisco! 🌉
 - *2026.11*: &nbsp;🤖 Our paper [Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377) is available on arXiv. Check out the [project page](https://ntumars.github.io/ContactHarness/)!
 - *2026.8*: &nbsp;📄 Our survey "Learning Physical Interaction: A Survey of Tactile- and Force-aware Robot Learning" is available on [arXiv](https://arxiv.org/abs/2608.07558) (under review).
 - *2025.10*: &nbsp;✈️ Started as a Visiting Ph.D. Student at NTU, Singapore.
